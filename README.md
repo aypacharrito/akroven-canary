@@ -1,8 +1,8 @@
-# Akroven canary
+# ORNAV canary
 
-Disposable test site for Akroven's release pipeline. It holds nothing private.
+Disposable test site for ORNAV's release pipeline. It holds nothing private.
 
-| Folder | Akroven project | Preset | Output | What it proves |
+| Folder | ORNAV project | Preset | Output | What it proves |
 |---|---|---|---|---|
 | `static/` | canary-static | Static | `static` | Build, protected Preview, A → B → A traffic rollback at one hostname |
 | `worker/` | canary-worker | Worker adapter | `worker` | Runtime variables reach the right environment |
@@ -15,4 +15,4 @@ Disposable test site for Akroven's release pipeline. It holds nothing private.
 
 ## Environment canary
 
-In Akroven → Environment Variables for canary-worker, set `AKROVEN_CANARY` to a different non-secret value for Preview and for Production. Build once. The Preview URL must return the Preview value and the production hostname the Production value. Then add a Preview branch override, rotate the value, and roll back, checking which value each release reports.
+In ORNAV → Environment Variables for canary-worker, set `AKROVEN_CANARY` to a different non-secret value for Preview and for Production. Build once. The Preview URL must return the Preview value and the production hostname the Production value. Then add a Preview branch override, rotate the value, and roll back, checking which value each release reports.
